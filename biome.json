@@ -52,6 +52,7 @@
       "!**/*.config.js",
       "!**/*.config.ts",
       "!.claude",
+      "!**/*.md",
       "!registry.json"
     ]
   }
